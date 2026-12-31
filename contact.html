@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact FoodExpress for help with an order, feedback or just to say hello.">
+  <title>Contact | FoodExpress</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="FoodExpress home"><span class="brand-mark">F</span>Food<span>Express</span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a><a class="active" href="contact.html">Contact</a></nav>
+    <a class="button button-small header-cta" href="menu.html">Order now <span aria-hidden="true">↗</span></a>
+  </div></header>
+  <main>
+    <section class="page-hero contact-hero"><div class="container page-hero-content"><p class="eyebrow">WE'RE ALL EARS</p><h1>Let's talk <span>food.</span></h1><p>Questions, feedback or a favorite dish to recommend? We'd love to hear from you.</p></div></section>
+    <section class="section contact-section"><div class="container contact-grid">
+      <div class="contact-details"><p class="eyebrow">GET IN TOUCH</p><h2>We're here<br>to help.</h2><p class="contact-intro">Our friendly team is ready to help with your order or answer any questions.</p>
+        <a class="contact-detail" href="mailto:hello@foodexpress.in"><span class="contact-icon">✉</span><span><small>Email us</small><strong>hello@foodexpress.in</strong></span></a>
+        <a class="contact-detail" href="tel:+911234567890"><span class="contact-icon">☎</span><span><small>Give us a call</small><strong>+91 12345 67890</strong></span></a>
+        <div class="contact-detail"><span class="contact-icon">◷</span><span><small>We're around</small><strong>Every day, 9 AM – 11 PM</strong></span></div>
+        <div class="contact-social"><p>Find us on social</p><div class="social-links"><a href="https://www.instagram.com/" aria-label="Instagram">ig</a><a href="https://www.facebook.com/" aria-label="Facebook">f</a><a href="https://www.youtube.com/" aria-label="YouTube">▶</a></div></div>
+      </div>
+      <form class="contact-form" action="mailto:hello@foodexpress.in" method="post" enctype="text/plain">
+        <h2>Drop us a note</h2><p>Fill in the form and we'll get back to you soon.</p>
+        <div class="form-row"><div class="form-field"><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="e.g. Priya Sharma" required></div><div class="form-field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div></div>
+        <div class="form-field"><label for="subject">What's this about?</label><select id="subject" name="subject" required><option value="" disabled selected>Choose a topic</option><option>Order support</option><option>Feedback</option><option>Partnership enquiry</option><option>Just saying hello</option></select></div>
+        <div class="form-field"><label for="message">Your message</label><textarea id="message" name="message" rows="5" placeholder="Tell us what's on your mind..." required></textarea></div>
+        <button class="button form-submit" type="submit">Send message <span aria-hidden="true">→</span></button>
+        <p class="form-note">This demo form opens your email app; it does not send data to a server.</p>
+      </form>
+    </div></section>
+    <section class="contact-note"><div class="container contact-note-inner"><span aria-hidden="true">🍽️</span><p>Hungry already? <a href="menu.html">Explore the menu</a> and find something delicious.</p></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-main">
+    <div class="footer-about"><a class="brand brand-light" href="index.html"><span class="brand-mark">F</span>Food<span>Express</span></a><p>Good food, good people, great delivery. Making every meal a little more special.</p><div class="social-links"><a href="https://www.instagram.com/" aria-label="Instagram">ig</a><a href="https://www.facebook.com/" aria-label="Facebook">f</a><a href="https://www.youtube.com/" aria-label="YouTube">▶</a></div></div>
+    <div class="footer-links"><h3>Explore</h3><a href="index.html">Home</a><a href="menu.html">Our menu</a><a href="about.html">About us</a><a href="contact.html">Contact</a></div>
+    <div class="footer-links"><h3>Get in touch</h3><a href="mailto:hello@foodexpress.in">hello@foodexpress.in</a><a href="tel:+911234567890">+91 12345 67890</a><p>Mon – Sun, 9 AM – 11 PM</p></div>
+  </div><div class="container footer-bottom"><span>© 2026 FoodExpress. Made with love and a little extra chutney.</span><span>Fresh food. Fast delivery.</span></div></footer>
+</body>
+</html>

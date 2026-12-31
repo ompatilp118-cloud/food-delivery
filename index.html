@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FoodExpress brings your favorite meals to your door, fresh and fast. Explore our menu and order today.">
+  <title>FoodExpress | Delicious food, delivered</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="FoodExpress home"><span class="brand-mark">F</span>Food<span>Express</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="button button-small header-cta" href="menu.html">Order now <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> GOOD FOOD. GOOD MOOD.</p>
+          <h1>Delicious Food<br>Delivered to <span>Your Door.</span></h1>
+          <p class="hero-description">Big cravings deserve better. Discover fresh, flavor-packed favorites delivered straight to your doorstep.</p>
+          <form class="search-bar" action="menu.html" method="get">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <label class="sr-only" for="food-search">Search dishes or cuisines</label>
+            <input id="food-search" type="search" name="q" placeholder="Search dishes or cuisines">
+            <button class="button search-button" type="submit">Find food</button>
+          </form>
+          <p class="delivery-note"><span aria-hidden="true">◷</span> Delivered fresh in 30 minutes or less</p>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image-wrap">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1100&q=85" alt="Freshly baked pizza topped with colorful vegetables">
+          </div>
+          <div class="floating-card rating-card"><span class="rating-star">★</span><strong>4.9/5</strong><small>loved by foodies</small></div>
+          <div class="floating-card delivery-card"><span class="delivery-emoji" aria-hidden="true">🛵</span><span><strong>Fast delivery</strong><small>At your doorstep</small></span></div>
+          <span class="hero-sparkle sparkle-one" aria-hidden="true">✦</span>
+          <span class="hero-sparkle sparkle-two" aria-hidden="true">✳</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section categories-section">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</p><h2>What are you craving?</h2></div>
+          <a class="text-link" href="menu.html">Explore full menu <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="category-grid">
+          <a class="category-card" href="menu.html#pizza"><span class="category-emoji">🍕</span><strong>Pizza</strong><span>3 dishes</span></a>
+          <a class="category-card" href="menu.html#burgers"><span class="category-emoji">🍔</span><strong>Burgers</strong><span>3 dishes</span></a>
+          <a class="category-card" href="menu.html#biryani"><span class="category-emoji">🍛</span><strong>Biryani</strong><span>3 dishes</span></a>
+          <a class="category-card" href="menu.html#chinese"><span class="category-emoji">🥡</span><strong>Chinese</strong><span>3 dishes</span></a>
+          <a class="category-card" href="menu.html#south-indian"><span class="category-emoji">🥘</span><strong>South Indian</strong><span>3 dishes</span></a>
+          <a class="category-card" href="menu.html#desserts"><span class="category-emoji">🍰</span><strong>Desserts</strong><span>3 treats</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-promo">
+      <div class="container promo-inner">
+        <div><p class="eyebrow">YOUR NEXT FAVORITE IS WAITING</p><h2>Good food is just<br><span>a few clicks away.</span></h2><p>Made with care. Packed with flavor. Delivered with a smile.</p><a class="button" href="menu.html">Browse the menu <span aria-hidden="true">→</span></a></div>
+        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85" alt="A table filled with a delicious meal to share">
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-about"><a class="brand brand-light" href="index.html"><span class="brand-mark">F</span>Food<span>Express</span></a><p>Good food, good people, great delivery. Making every meal a little more special.</p><div class="social-links"><a href="https://www.instagram.com/" aria-label="Instagram">ig</a><a href="https://www.facebook.com/" aria-label="Facebook">f</a><a href="https://www.youtube.com/" aria-label="YouTube">▶</a></div></div>
+      <div class="footer-links"><h3>Explore</h3><a href="index.html">Home</a><a href="menu.html">Our menu</a><a href="about.html">About us</a><a href="contact.html">Contact</a></div>
+      <div class="footer-links"><h3>Get in touch</h3><a href="mailto:hello@foodexpress.in">hello@foodexpress.in</a><a href="tel:+911234567890">+91 12345 67890</a><p>Mon – Sun, 9 AM – 11 PM</p></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 FoodExpress. Made with love and a little extra chutney.</span><span>Fresh food. Fast delivery.</span></div>
+  </footer>
+</body>
+</html>
